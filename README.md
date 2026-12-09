@@ -3,14 +3,16 @@
 A NoSQL MongoDB & Express web application for managing agricultural records across Luweero District Local Government (Uganda), including registered farmers, farm landholdings, crop/livestock production, produce market transactions, and extension advisory visits.
 
 ---
+## user name: admin
+## Password: admin123
 
-## 📁 Project Architecture & Directory Structure
+## Project Architecture & Directory Structure
 
 ```
 luweero_agri_db/
-├── client/                     # 🌐 FRONTEND (Client)
+├── client/                     #  FRONTEND (Client)
 │   └── index.html              # Single-page dashboard, Bootstrap Icons, charts, receipt & PDF print engine
-├── server/                     # ⚙️ BACKEND (Server)
+├── server/                     # BACKEND (Server)
 │   ├── server.js               # Express API backend, static asset server, CRUD endpoints, CSV stream
 │   ├── seed.js                 # Native Node.js database seeder (runs anywhere including Render & Atlas)
 │   ├── seed_database.js        # MongoDB shell database seed script (mongosh)
@@ -24,7 +26,7 @@ luweero_agri_db/
 
 ---
 
-## 🚀 Quick Start (Local Development)
+##  Quick Start (Local Development)
 
 ### 1. Install Dependencies
 ```bash
@@ -56,7 +58,7 @@ npm run seed:mongo
 npm start
 ```
 Open your browser and visit:
-👉 **`http://localhost:3000`**
+ **`http://localhost:3000`**
 
 *(Note: running `node server/server.js` or `node server.js` will also work seamlessly)*
 
@@ -97,7 +99,7 @@ MONGODB_URI="your_mongodb_atlas_connection_string" npm run seed
 
 ---
 
-## 🛠️ API & System Endpoints
+##  API & System Endpoints
 
 | Method | Endpoint | Description |
 |---|---|---|
